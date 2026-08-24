@@ -1,0 +1,4 @@
+[console_scripts]
+offboard_takeoff = uav_control.offboard_takeoff:main
+position_listener = uav_control.position_listener:main
+
